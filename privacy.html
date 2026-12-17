@@ -1,113 +1,89 @@
-Privacy Policy
-Application: Stealth Node | Entity: Stealth Node (Proposed Entity) | Effective Date: December 17, 2026 | Version: 1.0
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Stealth Node</title>
+  <style>
+    :root {
+      --bg: #121B22;
+      --card: #1F2C34;
+      --accent: #00A884;
+      --text: #E9EDEF;
+      --muted: #8696A0;
+      --border: #2A3942;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    .back { display: inline-block; color: var(--accent); text-decoration: none; margin-bottom: 18px; font-size: 14px; font-weight: 600; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    h1 { color: var(--accent); font-size: 26px; margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    h2 { color: var(--text); font-size: 17px; margin: 22px 0 8px; }
+    p, li { color: var(--muted); font-size: 14.5px; margin-bottom: 8px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    footer { text-align: center; margin-top: 28px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back">← Back to Home</a>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Application: Stealth Node | Entity: Stealth Node (Proposed Entity) | Effective Date: December 17, 2026 | Version: 1.0</div>
 
-1. Introduction & Scope
-This Privacy Policy governs the collection, processing, storage, and protection of personal data by Stealth Node (Proposed Entity) ("Stealth Node", "we", "our", or "us") in connection with the Stealth Node Android mobile application and official website (stealthnode.in). This policy is drafted in compliance with the Digital Personal Data Protection (DPDP) Act, 2023, the Information Technology Act, 2000, the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, and the CERT-In Directions, 2022. By downloading, installing, or using Stealth Node, you consent to the practices described herein.
+      <h2>1. Introduction &amp; Legal Compliance</h2>
+      <p>This Privacy Policy explains how Stealth Node (Proposed Entity) collects, uses, and protects your data in compliance with the Digital Personal Data Protection (DPDP) Act, 2023, the IT Act, 2000, IT Rules, 2021, and CERT-In Directions, 2022.</p>
 
-2. Encrypted Architecture & Minimal Metadata
-Stealth Node operates on a dual-engine communication model: (a) Online Text Messaging via Firebase Cloud Firestore, and (b) Offline Peer-to-Peer (P2P) Mesh Messaging via Wi-Fi Direct and Bluetooth. While message payloads are cryptographically encrypted prior to transmission, limited operational metadata (such as sender Node ID, receiver Node ID, and message timestamps) is processed solely to route online messages and maintain active chat lists. We do not sell, rent, or monetize user metadata for advertising.
+      <h2>2. Dual-Engine Encrypted Architecture</h2>
+      <p>Stealth Node offers: (a) Online Cloud Text Messaging via Firebase Cloud Firestore with Hardware ECDH + AES-256-GCM / AES-256-CBC encryption and automatic 7-day cloud purge, and (b) Offline P2P Mesh Messaging via Wi-Fi Direct and Bluetooth stored strictly in your device's local SQLite &amp; private sandbox (never saved to your public gallery).</p>
 
-3. Local-First Offline Processing
-Offline messages, photos, videos, documents, and voice notes transmitted via Wi-Fi Direct or Bluetooth occur directly between nearby devices without passing through our cloud servers. All offline communication history is stored exclusively on your local device.
+      <h2>3. Information We Do NOT Collect</h2>
+      <ul>
+        <li>We do not collect bank passwords, UPI PINs, or card numbers.</li>
+        <li>We do not collect or upload biometric/fingerprint templates.</li>
+        <li>We do not access or upload your phone Contacts / Address Book.</li>
+        <li>We do not track continuous GPS location or scan your gallery.</li>
+        <li>We do not store offline P2P chats or media on cloud servers.</li>
+      </ul>
 
-4. Information We Do NOT Collect
-- We do not collect or store your bank account passwords, UPI PINs, or debit/credit card numbers.
-- We do not collect, upload, or store your biometric/fingerprint templates.
-- We do not access or upload your phone Contacts / Address Book.
-- We do not track or log your continuous GPS location history.
-- We do not access or scan your entire phone gallery or unshared personal files.
-- We do not store plaintext copies of your offline P2P media or messages on our cloud servers.
+      <h2>4. Essential Data We Collect</h2>
+      <ul>
+        <li><strong>Account Identity:</strong> Verified Google Sign-In email (OAuth 2.0), display name, and Unique Stealth Node ID (SN-XXXXXXXX).</li>
+        <li><strong>Subscriptions &amp; Referrals:</strong> Plan status (₹199/₹299/₹599), Razorpay transaction IDs, referral codes, and voluntary UPI ID for wallet withdrawals.</li>
+        <li><strong>Anti-Fraud:</strong> Device instance ID for single-device binding and preventing fake referrals.</li>
+      </ul>
 
-5. Information Collected for Account, Subscriptions & Referrals
-To authenticate users, prevent fraud, and manage Pro Pass subscriptions and referral rewards, we collect only the following essential details:
-- Account Identity: Verified email address from Google Sign-In (OAuth 2.0), display name, and generated Unique Stealth Node ID (SN-XXXXXXXX).
-- Direct Referral & Wallet Data: Referral codes, invite tracking records, trial/subscription status, and the UPI ID you voluntarily submit for withdrawing eligible referral rewards.
-- Anti-Fraud Identifiers: Basic device/app instance identifiers strictly used for single-device binding and to detect and prevent fake accounts, self-referrals, and promotional abuse.
+      <h2>5. Hardware Permissions Justification</h2>
+      <p>Permissions are requested strictly for core features: <strong>Location &amp; Nearby Wi-Fi / Bluetooth</strong> (required by Android OS for P2P discovery only), <strong>Camera &amp; Microphone</strong> (for offline media), <strong>Photo Picker</strong> (scoped media access), <strong>Foreground Service &amp; Battery Exemption</strong> (real-time mesh delivery), and <strong>BiometricPrompt</strong> (local app lock).</p>
 
-6. Hardware & Operating System Permissions Justification
-Stealth Node requests only the permissions required for its core features:
-- Location & Nearby Wi-Fi Devices: Required by the Android OS exclusively to discover and connect to nearby peers via Wi-Fi Direct. We do not use this for GPS tracking.
-- Bluetooth Scan & Connect: Used as an automatic offline text-messaging fallback when Wi-Fi Direct is unavailable.
-- Camera & Microphone: Accessed only when you actively capture a photo or record a voice note inside an offline chat.
-- Media Access (Android Photo Picker): For Android 13, 14, and 15+, we use the system Photo Picker / scoped media access so the app can only access the specific photo or video you explicitly select to send.
-- Foreground Service & Persistent Notification Bar: Runs a visible persistent notification ("Stealth Node Mesh Active") so offline P2P sockets remain alive to receive messages in real time.
-- Battery Optimization Exemption & WakeLock: Requested so Android does not terminate background mesh listeners and so incoming offline/online alerts can wake the screen when locked.
-- Biometric Authentication: Uses the native Android BiometricPrompt API to lock your app. Biometric data never leaves your device's secure hardware.
+      <h2>6. Third-Party Infrastructure</h2>
+      <p>We use <strong>Google Firebase</strong> (Auth, Firestore, Cloud Functions, Crashlytics), <strong>OneSignal</strong> (push notifications), and <strong>Razorpay</strong> (RBI-authorized payment processing). These providers may process encrypted tokens on secure global servers.</p>
 
-7. Private App-Sandbox Storage (No Public Gallery Saving)
-To maximize user privacy, Stealth Node does not save received offline photos, videos, or voice notes into your phone's public Gallery or Downloads folder. All received media is stored strictly inside the app's private internal sandbox directory and is automatically erased if you uninstall the application.
+      <h2>7. DPDP Act 2023 Rights, Deletion &amp; 18+ Policy</h2>
+      <p>Stealth Node is strictly for users aged 18+. You may delete your account and cloud records anytime via <strong>Settings &gt; Delete Account &amp; Data</strong>, withdraw consent, or nominate a representative under the DPDP Act, 2023. Security incidents are reported to CERT-In within 6 hours as mandated by law.</p>
 
-8. Offline Large File Transfer (Up to 500 MB) & Temporary Cache
-When transferring large files (up to 500 MB) over Wi-Fi Direct, files may be processed in sequential data chunks using temporary local cache storage on your device. Once the transfer completes or is canceled, temporary cache chunks are automatically cleared to protect storage integrity.
-
-9. Cryptographic & Security Standards
-We implement industry-standard cryptographic mechanisms with clear functional separation:
-- Message Encryption: Hardware ECDH + AES-256-GCM and per-chat AES-256-CBC with secure random Initialization Vectors (IVs) for online chats, and AES-256-CBC for offline mesh payloads.
-- Message Integrity: GCM authentication tags and HMAC-SHA256 to detect and block tampered online messages.
-- Cryptographic Hashing: SHA-256 for key derivation and anonymized Node ID generation.
-- Data in Transit: TLS 1.3 / HTTPS for all communications with Firebase, Google, OneSignal, and Razorpay servers.
-
-10. Local SQLite Storage & 7-Day Cloud Auto-Deletion
-Offline chat records are stored locally in your device's SQLite database. Online encrypted messages stored in Cloud Firestore are assigned an automatic 7-day expiration timestamp (TTL), after which they are permanently purged from cloud storage.
-
-11. Google Sign-In (OAuth 2.0) Data Handling
-Authentication is handled via Google Sign-In (OAuth 2.0). Stealth Node never sees or stores your Google password; we receive only a verified authentication token and basic profile email to establish your account.
-
-12. Third-Party Payment Gateway Data Flow (Razorpay)
-All Subscription Fees and eligible referral payouts are processed through Razorpay (an RBI-authorized payment aggregator). Payment verification is handled server-to-server using HMAC-SHA256 signed webhooks. We store only transaction IDs, payment status, subscription validity dates, and your withdrawal UPI ID.
-
-13. Firebase Services Integration
-We use Google Firebase services—specifically Firebase Authentication, Cloud Firestore, Cloud Functions, and Firebase Crashlytics—to manage user sessions, route encrypted online messages, maintain referral wallet ledgers, and diagnose app crashes. Crashlytics collects anonymized device model, OS version, and stack traces without capturing chat contents.
-
-14. OneSignal Push Notification Data Flow
-We integrate OneSignal exclusively to deliver real-time push notifications for incoming online messages. OneSignal processes anonymized device push tokens and notification delivery telemetry in accordance with its privacy policy.
-
-15. Offline Mesh Relay Node Privacy & Zero Liability
-In offline peer-to-peer mesh routing, encrypted data packets may pass between connected devices. Intermediate devices (Relay Nodes) cannot decrypt or inspect the contents of packets not addressed to them. Neither Stealth Node nor any relay node user bears responsibility for unlawful content transmitted by third-party users.
-
-16. User-Induced Leaks, Device Loss & Rooted Devices Disclaimer
-- User Actions: Stealth Node cannot prevent data exposure if a user takes screenshots, records their screen, shares an unlocked device, or grants third-party apps access to their device.
-- No Cloud Recovery: Because offline chats and media exist strictly in local device storage, Stealth Node cannot recover your offline data if your phone is lost, damaged, formatted, or if the app is uninstalled.
-- Rooted / Modified Devices: Users operating rooted, jailbroken, or custom-ROM Android devices assume full responsibility for local storage security.
-
-17. Law Enforcement, Subpoenas & Legal Compliance
-We comply with valid legal orders, subpoenas, and directions issued by competent Indian courts or law enforcement agencies under the IT Act, 2000 and the Bharatiya Sakshya Adhiniyam (BSA), 2023. Because offline P2P messages and media are never transmitted to or stored on our servers, Stealth Node is technically incapable of producing offline chat logs as evidence.
-
-18. Data Retention & Account Deletion Rights
-You may permanently delete your account and associated cloud records at any time using the "Delete Account & Data" option inside the app's Settings tab. Upon deletion, your cloud profile and active session are erased, subject to minimal financial/tax logs required by Indian law.
-
-19. DPDP Act, 2023 — Consent Withdrawal & Nominee Rights
-Under the Digital Personal Data Protection Act, 2023, you have the right to:
-- Withdraw Consent: You may withdraw your consent for data processing at any time by revoking OS permissions or deleting your account via Settings (note that withdrawing essential consent will disable app functionality).
-- Right to Nominate: You have the right to nominate an individual to exercise your data rights (including closing your account or settling eligible wallet balances) in the event of your death or incapacity, by emailing our Grievance Officer with valid verification documents.
-
-20. Children's Privacy Protection (Strictly 18+ Only)
-Stealth Node is strictly intended for individuals aged 18 years and older. During onboarding/login, users must confirm that they are at least 18 years of age. We do not knowingly collect personal data from minors in compliance with the DPDP Act, 2023 and the POCSO Act, 2012. Any account found to belong to a minor will be immediately terminated and purged.
-
-21. Cross-Border Data Transfer Disclaimers
-Third-party infrastructure providers such as Google Firebase and OneSignal may process encrypted data or push tokens on secure global servers outside India. By using Stealth Node, you consent to such cross-border processing subject to Indian legal safeguards.
-
-22. Data Breach Notification Protocols (CERT-In Directions, 2022)
-In the event of a confirmed cybersecurity incident or personal data breach, Stealth Node will report the incident to CERT-In within 6 hours of detection and notify affected users as required under applicable Indian law. Basic system and authentication logs are maintained securely for 180 days as mandated by CERT-In guidelines.
-
-23. User Control & Opt-Out Rights
-You control all hardware permissions through your Android device settings. You may disable notifications, revoke camera/microphone access, or unbind your device at any time.
-
-24. Cookies & Website Analytics
-Our official website (stealthnode.in) uses minimal essential cookies strictly for site performance and security. We do not deploy invasive third-party ad-tracking cookies.
-
-25. Policy Updates & Version Changes
-We may update this Privacy Policy periodically, including alongside software releases or changes in Indian law. Updated versions will be published on this page with a revised Effective Date and Version Number.
-
-26. Grievance Officer, DPO Contact & Governing Law
-In accordance with the IT Rules, 2021 and the DPDP Act, 2023, any privacy concerns, data requests, or grievances may be directed to our designated Grievance Officer. We acknowledge complaints within 24 hours and resolve them within 15 days.
-
-Name: Are Surya Prakash
-Designation: Grievance Officer & Data Protection Officer (DPO)
-Entity: Stealth Node (Proposed Entity)
-Email: support@stealthnode.in
-Location: Hyderabad, Telangana, India
-
-Governing Law & Jurisdiction: This Privacy Policy shall be governed by and construed in accordance with the laws of India. Any disputes arising out of or in connection with this Privacy Policy shall be subject to the exclusive jurisdiction of the competent courts in Hyderabad, Telangana, India.
-
-© 2026 Stealth Node (Proposed Entity). All rights reserved.
+      <h2>8. Grievance Officer &amp; DPO Contact</h2>
+      <p>Complaints are acknowledged within 24 hours and resolved within 15 days.</p>
+      <p><strong>Name:</strong> Are Surya Prakash<br/>
+      <strong>Designation:</strong> Grievance Officer &amp; Data Protection Officer (DPO)<br/>
+      <strong>Entity:</strong> Stealth Node (Proposed Entity)<br/>
+      <strong>Email:</strong> support@stealthnode.in<br/>
+      <strong>Location:</strong> Hyderabad, Telangana, India</p>
+    </div>
+    <footer>© 2026 Stealth Node (Proposed Entity) · stealthnode.in · All rights reserved.</footer>
+  </div>
+</body>
+</html>
