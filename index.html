@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stealth Node — Private Offline Mesh & Encrypted Cloud Messaging</title>
+  <title>Stealth Node — Private Offline Mesh &amp; Encrypted Cloud Messaging</title>
   <style>
     :root {
       --bg: #121B22;
@@ -35,7 +35,19 @@
     .brand { font-size: 20px; font-weight: 700; color: var(--accent); letter-spacing: 1px; text-decoration: none; }
     .nav-links a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 14px; }
     .nav-links a:hover { color: var(--accent); }
-    .hero { text-align: center; padding: 30px 10px 40px; }
+    .hero { text-align: center; padding: 24px 10px 36px; }
+    .launch-badge {
+      display: inline-block;
+      background: rgba(0, 168, 132, 0.15);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
     .hero h1 { font-size: 32px; margin-bottom: 14px; line-height: 1.3; }
     .hero p { color: var(--muted); max-width: 680px; margin: 0 auto 24px; font-size: 15px; }
     .btn {
@@ -43,12 +55,26 @@
       background: var(--accent);
       color: #0B141A;
       font-weight: 700;
-      padding: 13px 28px;
+      padding: 14px 30px;
       border-radius: 30px;
       text-decoration: none;
-      font-size: 15px;
+      font-size: 15.5px;
+      transition: opacity 0.2s;
     }
+    .btn:hover { opacity: 0.9; }
     .sub-note { color: var(--muted); font-size: 13px; margin-top: 14px; }
+    .install-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 24px auto 0;
+      max-width: 620px;
+      text-align: left;
+    }
+    .install-box h3 { color: var(--accent); font-size: 15px; margin-bottom: 8px; }
+    .install-box ol { padding-left: 18px; color: var(--muted); font-size: 13.5px; }
+    .install-box li { margin-bottom: 4px; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -98,10 +124,20 @@
     </nav>
 
     <div class="hero">
+      <div class="launch-badge">v1.0 LAUNCH OFFER • 30 DAYS 100% FREE</div>
       <h1>Private Offline Mesh &amp; Encrypted Cloud Messaging</h1>
-      <p>Communicate with zero internet using Wi-Fi Direct &amp; Bluetooth P2P mesh, or chat online with End-to-End Encryption (Hardware ECDH + AES-256-GCM &amp; AES-256-CBC).</p>
-      <a href="#" class="btn">Download Android APK (v1.0)</a>
-      <div class="sub-note">3-Day Free Trial • Flexible Pro Plans (₹199 / ₹299 / ₹599) • No Auto-Debit</div>
+      <p>Communicate with zero internet using Wi-Fi Direct &amp; Bluetooth P2P mesh, or chat online with End-to-End Encryption (Hardware ECDH + AES-256-GCM).</p>
+      <a href="stealthnode-v1.0.apk" download class="btn">Download Android APK (v1.0)</a>
+      <div class="sub-note">30-Day Free Trial • Flexible Pro Plans (₹199 / ₹299 / ₹599) • No Auto-Debit</div>
+
+      <div class="install-box">
+        <h3>How to Install on Android (30 Seconds)</h3>
+        <ol>
+          <li>Tap <strong>Download Android APK (v1.0)</strong> above and open the downloaded file.</li>
+          <li>If Android asks for permission, tap <strong>Settings → Allow from this source</strong>.</li>
+          <li>Tap <strong>Install</strong> (or <strong>Install anyway</strong> if Play Protect prompts) and sign in with Google.</li>
+        </ol>
+      </div>
     </div>
 
     <div class="section" id="about">
@@ -115,16 +151,16 @@
         <p>Send text, photos, videos, voice notes, and large files up to 500 MB directly between nearby devices over Wi-Fi Direct &amp; Bluetooth. Stored privately in app sandbox—never dumped into your public gallery.</p>
       </div>
       <div class="card">
-        <h3>Encrypted Online Chat</h3>
-        <p>Fast online text messaging protected by Hardware ECDH + AES-256-GCM and per-chat AES-256-CBC + HMAC-SHA256 encryption, with automatic 7-day cloud purge.</p>
+        <h3>Encrypted Online Chat &amp; Media</h3>
+        <p>Fast online messaging and encrypted photo sharing protected by Hardware ECDH + AES-256-GCM encryption, with automatic 7-day cloud purge and auto-delete media.</p>
       </div>
       <div class="card">
         <h3>Transparent Subscription Model</h3>
-        <p>No ads, no data selling. Try free for 3 days, then choose a flexible Pro Pass:</p>
+        <p>No ads, no data selling. Try free for 30 days, then choose a flexible Pro Pass:</p>
         <ul>
-          <li>1 Month Starter: ₹199 (30 Days)</li>
-          <li>2 Months Plus: ₹299 (60 Days)</li>
-          <li>6 Months Pro: ₹599 (180 Days)</li>
+          <li>3 Months Starter: ₹199 (90 Days)</li>
+          <li>6 Months Plus: ₹299 (180 Days)</li>
+          <li>1 Year Pro: ₹599 (365 Days)</li>
         </ul>
         <p style="margin-top:8px;">Active subscribers can also earn a 10% single-level direct referral &amp; renewal reward (₹20 / ₹30 / ₹60).</p>
       </div>
