@@ -3,188 +3,228 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stealth Node — Private Offline Mesh &amp; Encrypted Cloud Messaging</title>
+  <title>Stealth Node — Official Offline Mesh & Encrypted Messaging App</title>
+  <meta name="description" content="Stealth Node is an Indian offline mesh networking and end-to-end encrypted messaging Android app. Chat with zero internet over Wi-Fi Direct & Bluetooth." />
+  <meta name="keywords" content="Stealth Node, Stealth Node app, offline mesh messaging, encrypted chat India, Wi-Fi Direct chat, stealthnode.in" />
+  <link rel="canonical" href="https://stealthnode.in/" />
+
+  <!-- Google Brand Schema (For #1 Search Ranking) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Stealth Node",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "CommunicationApplication",
+    "url": "https://stealthnode.in/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    }
+  }
+  </script>
+
   <style>
     :root {
-      --bg: #121B22;
-      --card: #1F2C34;
-      --accent: #00A884;
-      --text: #E9EDEF;
-      --muted: #8696A0;
-      --border: #2A3942;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --primary: #2563EB;
+      --primary-dark: #1D4ED8;
+      --accent: #059669;
+      --accent-soft: #ECFDF5;
+      --text-main: #1E293B;
+      --text-muted: #475569;
+      --border: #E2E8F0;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      padding: 24px 16px;
-    }
-    .container { max-width: 900px; margin: 0 auto; }
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 20px;
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text-main); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Navbar */
+    header {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      margin-bottom: 36px;
-      flex-wrap: wrap;
-      gap: 12px;
+      position: sticky; top: 0; z-index: 100;
     }
-    .brand { font-size: 20px; font-weight: 700; color: var(--accent); letter-spacing: 1px; text-decoration: none; }
-    .nav-links a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 14px; }
-    .nav-links a:hover { color: var(--accent); }
-    .hero { text-align: center; padding: 24px 10px 36px; }
-    .launch-badge {
-      display: inline-block;
-      background: rgba(0, 168, 132, 0.15);
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      padding: 4px 14px;
-      border-radius: 20px;
-      font-size: 12.5px;
-      font-weight: 700;
-      margin-bottom: 16px;
-      letter-spacing: 0.5px;
+    .nav-container {
+      max-width: 1100px; margin: 0 auto; padding: 16px 20px;
+      display: flex; justify-content: space-between; align-items: center;
     }
-    .hero h1 { font-size: 32px; margin-bottom: 14px; line-height: 1.3; }
-    .hero p { color: var(--muted); max-width: 680px; margin: 0 auto 24px; font-size: 15px; }
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #0B141A;
-      font-weight: 700;
-      padding: 14px 30px;
-      border-radius: 30px;
-      text-decoration: none;
-      font-size: 15.5px;
-      transition: opacity 0.2s;
+    .logo { font-size: 1.35rem; font-weight: 800; color: var(--primary); letter-spacing: 0.5px; }
+    .nav-links { display: flex; gap: 22px; font-weight: 600; font-size: 0.95rem; color: var(--text-muted); }
+    .nav-links a:hover { color: var(--primary); }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #EFF6FF 0%, #FFFFFF 55%, #ECFDF5 100%);
+      padding: 70px 20px 60px; text-align: center; border-bottom: 1px solid var(--border);
     }
-    .btn:hover { opacity: 0.9; }
-    .sub-note { color: var(--muted); font-size: 13px; margin-top: 14px; }
+    .badge {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      border: 1px solid #A7F3D0; padding: 6px 16px; border-radius: 999px;
+      font-size: 0.85rem; font-weight: 700; margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800;
+      color: #0F172A; max-width: 820px; margin: 0 auto 18px; line-height: 1.2;
+    }
+    .hero p {
+      font-size: 1.1rem; color: var(--text-muted); max-width: 680px; margin: 0 auto 30px;
+    }
+    .btn-primary {
+      display: inline-block; background: var(--primary); color: #FFFFFF;
+      padding: 15px 34px; border-radius: 999px; font-size: 1.05rem; font-weight: 700;
+      box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25); transition: 0.2s;
+    }
+    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); }
+    .hero-sub { margin-top: 16px; font-size: 0.9rem; color: var(--text-muted); font-weight: 500; }
+
+    /* Container & Sections */
+    .container { max-width: 1100px; margin: 0 auto; padding: 55px 20px; }
+    .section-title { font-size: 1.75rem; font-weight: 800; color: #0F172A; margin-bottom: 12px; text-align: center; }
+    .section-sub { text-align: center; color: var(--text-muted); max-width: 650px; margin: 0 auto 36px; }
+
+    /* Install Box */
     .install-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 22px;
-      margin: 24px auto 0;
-      max-width: 620px;
-      text-align: left;
+      background: var(--surface); border: 1px solid var(--border); border-left: 5px solid var(--accent);
+      border-radius: 14px; padding: 26px 30px; max-width: 780px; margin: 0 auto;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
     }
-    .install-box h3 { color: var(--accent); font-size: 15px; margin-bottom: 8px; }
-    .install-box ol { padding-left: 18px; color: var(--muted); font-size: 13.5px; }
-    .install-box li { margin-bottom: 4px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 18px;
-      margin: 30px 0;
-    }
+    .install-box h3 { color: var(--accent); margin-bottom: 12px; font-size: 1.15rem; }
+    .install-box ol { padding-left: 20px; color: var(--text-main); }
+    .install-box li { margin-bottom: 8px; }
+
+    /* Feature Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
     .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 28px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04); transition: 0.2s;
     }
-    .card h2, .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 18px; }
-    .card p, .card li { color: var(--muted); font-size: 14px; }
-    .card ul { padding-left: 18px; margin-top: 8px; }
-    .section {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 20px;
+    .card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(37, 99, 235, 0.08); }
+    .card-icon {
+      width: 46px; height: 46px; border-radius: 12px; background: #EFF6FF; color: var(--primary);
+      display: flex; align-items: center; justify-content: center; font-size: 1.4rem; margin-bottom: 16px;
     }
-    .section h2 { color: var(--accent); margin-bottom: 10px; font-size: 20px; }
-    .section p { color: var(--muted); font-size: 14.5px; margin-bottom: 8px; }
+    .card h3 { font-size: 1.2rem; color: #0F172A; margin-bottom: 10px; }
+    .card p, .card li { color: var(--text-muted); font-size: 0.96rem; }
+    .card ul { padding-left: 18px; margin-top: 10px; }
+    .card li { margin-bottom: 6px; }
+
+    /* Contact & About */
+    .info-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 32px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 16px; }
+    .info-item strong { display: block; color: #0F172A; font-size: 0.9rem; }
+    .info-item span { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* Footer */
     footer {
-      text-align: center;
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 13px;
+      background: #FFFFFF; border-top: 1px solid var(--border);
+      padding: 36px 20px; text-align: center; color: var(--text-muted); font-size: 0.9rem;
     }
-    footer a { color: var(--muted); text-decoration: none; margin: 0 8px; }
-    footer a:hover { color: var(--accent); }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin-bottom: 14px; font-weight: 600; }
+    .footer-links a:hover { color: var(--primary); }
   </style>
 </head>
 <body>
-  <div class="container">
-    <nav>
-      <a href="index.html" class="brand">STEALTH NODE</a>
-      <div class="nav-links">
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">STEALTH NODE</a>
+      <nav class="nav-links">
         <a href="#about">About</a>
+        <a href="#features">Features</a>
         <a href="#contact">Contact</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
-      </div>
-    </nav>
-
-    <div class="hero">
-      <div class="launch-badge">v1.0 LAUNCH OFFER • 30 DAYS 100% FREE</div>
-      <h1>Private Offline Mesh &amp; Encrypted Cloud Messaging</h1>
-      <p>Communicate with zero internet using Wi-Fi Direct &amp; Bluetooth P2P mesh, or chat online with End-to-End Encryption (Hardware ECDH + AES-256-GCM).</p>
-      <a href="stealthnode-v1.0.apk" download class="btn">Download Android APK (v1.0)</a>
-      <div class="sub-note">30-Day Free Trial • Flexible Pro Plans (₹199 / ₹299 / ₹599) • No Auto-Debit</div>
-
-      <div class="install-box">
-        <h3>How to Install on Android (30 Seconds)</h3>
-        <ol>
-          <li>Tap <strong>Download Android APK (v1.0)</strong> above and open the downloaded file.</li>
-          <li>If Android asks for permission, tap <strong>Settings → Allow from this source</strong>.</li>
-          <li>Tap <strong>Install</strong> (or <strong>Install anyway</strong> if Play Protect prompts) and sign in with Google.</li>
-        </ol>
-      </div>
+      </nav>
     </div>
+  </header>
 
-    <div class="section" id="about">
-      <h2>About Us</h2>
-      <p>Stealth Node (Proposed Entity) is an Indian communication software initiative based in Hyderabad, Telangana. We build privacy-first, local-first messaging technology designed to keep people connected even when cellular networks or the internet are unavailable.</p>
+  <section class="hero">
+    <div class="badge">v1.0 LAUNCH OFFER • 30 DAYS 100% FREE</div>
+    <h1>Private Offline Mesh & Encrypted Cloud Messaging</h1>
+    <p>Communicate with zero internet using Wi-Fi Direct & Bluetooth P2P mesh, or chat online with End-to-End Encryption (Hardware ECDH + AES-256-GCM).</p>
+    <a href="StealthNode-v1.0.apk" class="btn-primary">Download Android APK (v1.0)</a>
+    <div class="hero-sub">30-Day Free Trial • Flexible Pro Plans (₹199 / ₹299 / ₹599) • No Auto-Debit</div>
+  </section>
+
+  <section class="container" style="padding-bottom: 10px;">
+    <div class="install-box">
+      <h3>How to Install on Android (30 Seconds)</h3>
+      <ol>
+        <li>Tap <strong>Download Android APK (v1.0)</strong> above and open the downloaded file.</li>
+        <li>If Android asks for permission, tap <strong>Settings → Allow from this source</strong>.</li>
+        <li>Tap <strong>Install</strong> (or <em>Install anyway</em> if Play Protect prompts) and sign in with Google.</li>
+      </ol>
     </div>
+  </section>
 
+  <section id="features" class="container">
+    <h2 class="section-title">Built for Privacy & Zero-Internet Reliability</h2>
+    <p class="section-sub">Stay connected during network outages, travel, campus zones, or emergencies without sacrificing your data.</p>
     <div class="grid">
       <div class="card">
+        <div class="card-icon">📡</div>
         <h3>Offline Mesh Engine</h3>
-        <p>Send text, photos, videos, voice notes, and large files up to 500 MB directly between nearby devices over Wi-Fi Direct &amp; Bluetooth. Stored privately in app sandbox—never dumped into your public gallery.</p>
+        <p>Send text, photos, videos, voice notes, and large files up to 500 MB directly between nearby devices over Wi-Fi Direct & Bluetooth. Stored privately in app sandbox—never dumped into your public gallery.</p>
       </div>
       <div class="card">
-        <h3>Encrypted Online Chat &amp; Media</h3>
+        <div class="card-icon">🔐</div>
+        <h3>Encrypted Online Chat & Media</h3>
         <p>Fast online messaging and encrypted photo sharing protected by Hardware ECDH + AES-256-GCM encryption, with automatic 7-day cloud purge and auto-delete media.</p>
       </div>
       <div class="card">
+        <div class="card-icon">💎</div>
         <h3>Transparent Subscription Model</h3>
         <p>No ads, no data selling. Try free for 30 days, then choose a flexible Pro Pass:</p>
         <ul>
-          <li>3 Months Starter: ₹199 (90 Days)</li>
-          <li>6 Months Plus: ₹299 (180 Days)</li>
-          <li>1 Year Pro: ₹599 (365 Days)</li>
+          <li><strong>3 Months Starter:</strong> ₹199 (90 Days)</li>
+          <li><strong>6 Months Plus:</strong> ₹299 (180 Days)</li>
+          <li><strong>1 Year Pro:</strong> ₹599 (365 Days)</li>
         </ul>
-        <p style="margin-top:8px;">Active subscribers can also earn a 10% single-level direct referral &amp; renewal reward (₹20 / ₹30 / ₹60).</p>
+        <p style="margin-top:8px;">Active subscribers earn a 10% single-level direct referral & renewal reward (₹20 / ₹30 / ₹60).</p>
       </div>
     </div>
+  </section>
 
-    <div class="section" id="contact">
-      <h2>Contact Us &amp; Grievance Redressal</h2>
-      <p><strong>Entity:</strong> Stealth Node (Proposed Entity)</p>
-      <p><strong>Grievance Officer &amp; DPO:</strong> Are Surya Prakash</p>
-      <p><strong>Support Email:</strong> support@stealthnode.in</p>
-      <p><strong>Location:</strong> Hyderabad, Telangana, India</p>
-      <p style="margin-top:10px;">Support queries are acknowledged within 24 hours and resolved within 15 days in accordance with Indian IT Rules, 2021.</p>
+  <section id="about" class="container" style="padding-top: 10px;">
+    <div class="info-box">
+      <h2 style="color:#0F172A; margin-bottom:10px;">About Us</h2>
+      <p style="color:var(--text-muted);">
+        <strong>Stealth Node</strong> is an Indian communication software initiative operated as a <strong>Sole Proprietorship</strong> (Proprietor: Are Surya Prakash) based in Hyderabad, Telangana. We build privacy-first, local-first messaging technology designed to keep people connected even when cellular networks or the internet are unavailable.
+      </p>
     </div>
+  </section>
 
-    <footer>
-      <div style="margin-bottom:10px;">
-        <a href="#about">About Us</a> ·
-        <a href="#contact">Contact Us</a> ·
-        <a href="privacy.html">Privacy Policy</a> ·
-        <a href="terms.html">Terms &amp; Conditions</a> ·
-        <a href="refund.html">Refund &amp; Cancellation Policy</a>
+  <section id="contact" class="container" style="padding-top: 0;">
+    <div class="info-box">
+      <h2 style="color:#0F172A; margin-bottom:6px;">Contact Us & Grievance Redressal</h2>
+      <p style="color:var(--text-muted); font-size:0.95rem;">Support queries are acknowledged within 24 hours and resolved within 15 days in accordance with Indian IT Rules, 2021.</p>
+      <div class="info-grid">
+        <div class="info-item"><strong>Entity</strong><span>Stealth Node (Sole Proprietorship)</span></div>
+        <div class="info-item"><strong>Proprietor & Grievance Officer (DPO)</strong><span>Are Surya Prakash</span></div>
+        <div class="info-item"><strong>Support Email</strong><span>support@stealthnode.in</span></div>
+        <div class="info-item"><strong>Location</strong><span>Hyderabad, Telangana, India</span></div>
       </div>
-      <div>© 2026 Stealth Node (Proposed Entity) · stealthnode.in · All rights reserved.</div>
-    </footer>
-  </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="refund.html">Refund & Cancellation Policy</a>
+    </div>
+    <p>© 2026 Stealth Node (Sole Proprietorship — Proprietor: Are Surya Prakash) · stealthnode.in · All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
